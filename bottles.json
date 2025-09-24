@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "AquaPure",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 80,
+    "weight": "120g",
+    "lifespan": "6 months",
+    "hotColdSupport": "Cold only",
+    "image": "https://example.com/images/bottle1.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "GlassMate",
+    "capacity": "1L",
+    "material": "Glass",
+    "color": "Transparent",
+    "price": 200,
+    "weight": "600g",
+    "lifespan": "2 years",
+    "hotColdSupport": "Cold only",
+    "image": "https://example.com/images/bottle2.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "SteelPro",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price": 350,
+    "weight": "450g",
+    "lifespan": "5 years",
+    "hotColdSupport": "Hot & Cold",
+    "image": "https://example.com/images/bottle3.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "FreshSip",
+    "capacity": "330ml",
+    "material": "Plastic",
+    "color": "Green",
+    "price": 60,
+    "weight": "100g",
+    "lifespan": "8 months",
+    "hotColdSupport": "Cold only",
+    "image": "https://example.com/images/bottle4.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "ThermoMax",
+    "capacity": "2L",
+    "material": "Aluminum",
+    "color": "Black",
+    "price": 500,
+    "weight": "700g",
+    "lifespan": "4 years",
+    "hotColdSupport": "Hot & Cold",
+    "image": "https://example.com/images/bottle5.jpg"
+  }
+]
